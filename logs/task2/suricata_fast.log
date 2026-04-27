@@ -1,0 +1,6 @@
+04/27/2026-05:15:35.650516  [**] [1:1000004:1] LOCAL SCAN possible nmap version probe (-sV) [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.10:22 -> 172.30.0.20:60574
+04/27/2026-05:15:35.871710  [**] [1:1000003:1] LOCAL SSH brute-force attempt [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:60616 -> 172.30.0.10:22
+04/27/2026-05:15:35.883827  [**] [1:1000002:1] LOCAL SCAN TCP ACK probe (-sA) [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:60616 -> 172.30.0.10:22
+04/27/2026-05:15:35.935257  [**] [1:1000002:1] LOCAL SCAN TCP ACK probe (-sA) [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.10:22 -> 172.30.0.20:60616
+04/27/2026-05:16:10.206325  [**] [1:1000003:1] LOCAL SSH brute-force attempt [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:58384 -> 172.30.0.10:22
+04/27/2026-05:16:13.307101  [**] [1:1000001:1] LOCAL SCAN TCP SYN to multiple ports [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:58416 -> 172.30.0.10:22

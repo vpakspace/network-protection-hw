@@ -1,0 +1,36 @@
+services:
+  defender:
+    build: ./defender
+    container_name: defender
+    hostname: defender
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_NICE
+    networks:
+      labnet:
+        ipv4_address: 172.30.0.10
+    volumes:
+      - ./logs/suricata:/var/log/suricata
+      - ./logs/fail2ban:/var/log/fail2ban
+    restart: unless-stopped
+
+  attacker:
+    build: ./attacker
+    container_name: attacker
+    hostname: attacker
+    networks:
+      labnet:
+        ipv4_address: 172.30.0.20
+    tty: true
+    stdin_open: true
+    depends_on:
+      - defender
+    command: ["sleep", "infinity"]
+
+networks:
+  labnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

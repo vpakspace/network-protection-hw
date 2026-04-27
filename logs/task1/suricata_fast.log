@@ -1,0 +1,3 @@
+04/27/2026-05:14:35.595186  [**] [1:1000002:1] LOCAL SCAN TCP ACK probe (-sA) [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:48599 -> 172.30.0.10:1720
+04/27/2026-05:14:38.772875  [**] [1:1000001:1] LOCAL SCAN TCP SYN to multiple ports [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:37588 -> 172.30.0.10:3306
+04/27/2026-05:14:45.323143  [**] [1:1000003:1] LOCAL SSH brute-force attempt [**] [Classification: (null)] [Priority: 3] {TCP} 172.30.0.20:54262 -> 172.30.0.10:22

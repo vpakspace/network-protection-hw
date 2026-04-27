@@ -1,0 +1,8 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-04-27 05:14 UTC
+Nmap scan report for defender.network-protection-hw_labnet (172.30.0.10)
+Host is up (0.0000030s latency).
+All 1000 scanned ports on defender.network-protection-hw_labnet (172.30.0.10) are in ignored states.
+Not shown: 1000 unfiltered tcp ports (reset)
+MAC Address: FE:65:8D:39:53:12 (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.16 seconds

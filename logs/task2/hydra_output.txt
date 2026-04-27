@@ -1,0 +1,33 @@
+Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).
+
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-04-27 05:15:35
+[DATA] max 4 tasks per 1 server, overall 4 tasks, 48 login tries (l:6/p:8), ~12 tries per task
+[DATA] attacking ssh://172.30.0.10:22/
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "123456" - 1 of 48 [child 0] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "password" - 2 of 48 [child 1] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "qwerty" - 3 of 48 [child 2] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "admin123" - 4 of 48 [child 3] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "toor" - 5 of 48 [child 0] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "weakpass123" - 6 of 48 [child 1] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "P@ssw0rd" - 7 of 48 [child 2] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "admin" - pass "letmein" - 8 of 48 [child 3] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "root" - pass "123456" - 9 of 48 [child 0] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "root" - pass "password" - 10 of 48 [child 1] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "root" - pass "qwerty" - 11 of 48 [child 2] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "123456" - 11 of 48 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "password" - 11 of 48 [child 1] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "qwerty" - 11 of 48 [child 2] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "123456" - 11 of 48 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "password" - 11 of 48 [child 1] (0/0)
+[ATTEMPT] target 172.30.0.10 - login "root" - pass "admin123" - 12 of 48 [child 3] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "admin123" - 12 of 48 [child 3] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "qwerty" - 12 of 48 [child 2] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "123456" - 12 of 48 [child 0] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "password" - 12 of 48 [child 1] (0/0)
+[RE-ATTEMPT] target 172.30.0.10 - login "root" - pass "password" - 12 of 49 [child 1] (0/1)
+[ERROR] all children were disabled due too many connection errors
+[ERROR] 1 target was disabled because of too many errors
+[ERROR] 1 targets did not complete
+0 of 1 target completed, 0 valid password found
+[INFO] Writing restore file because 2 server scans could not be completed
+Hydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-04-27 05:16:18

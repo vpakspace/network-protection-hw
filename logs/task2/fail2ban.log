@@ -1,0 +1,13 @@
+2026-04-27 05:15:35,215 fail2ban.actions        [48]: NOTICE  [sshd] Flush ticket(s) with iptables-multiport
+2026-04-27 05:15:35,664 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:35
+2026-04-27 05:15:35,937 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:35
+2026-04-27 05:15:35,937 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:35
+2026-04-27 05:15:35,938 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:35
+2026-04-27 05:15:35,970 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:35
+2026-04-27 05:15:36,258 fail2ban.actions        [48]: NOTICE  [sshd] Ban 172.30.0.20
+2026-04-27 05:15:38,042 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:38
+2026-04-27 05:15:38,042 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:38
+2026-04-27 05:15:38,042 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:38
+2026-04-27 05:15:38,073 fail2ban.filter         [48]: INFO    [sshd] Found 172.30.0.20 - 2026-04-27 05:15:38
+2026-04-27 05:15:38,317 fail2ban.actions        [48]: NOTICE  [sshd] 172.30.0.20 already banned
+2026-04-27 05:15:38,317 fail2ban.actions        [48]: NOTICE  [sshd] 172.30.0.20 already banned

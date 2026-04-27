@@ -1,0 +1,4 @@
+logs/suricata/
+logs/fail2ban/
+*.pcap
+*.tmp

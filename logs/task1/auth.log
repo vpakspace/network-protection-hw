@@ -1,0 +1,4 @@
+2026-04-27T05:13:44.829007+00:00 defender sshd[20]: Server listening on 0.0.0.0 port 22.
+2026-04-27T05:13:44.829054+00:00 defender sshd[20]: Server listening on :: port 22.
+2026-04-27T05:14:25.056860+00:00 defender sshd[74]: Connection closed by authenticating user root 172.30.0.20 port 57304 [preauth]
+2026-04-27T05:14:45.333283+00:00 defender sshd[83]: Connection closed by 172.30.0.20 port 54262

@@ -1,0 +1,19 @@
+2026-04-27T05:15:35.652286+00:00 defender sshd[148]: Invalid user admin from 172.30.0.20 port 60574
+2026-04-27T05:15:35.656695+00:00 defender sshd[148]: Received disconnect from 172.30.0.20 port 60574:11: Bye Bye [preauth]
+2026-04-27T05:15:35.656836+00:00 defender sshd[148]: Disconnected from invalid user admin 172.30.0.20 port 60574 [preauth]
+2026-04-27T05:15:35.936412+00:00 defender sshd[152]: Invalid user admin from 172.30.0.20 port 60614
+2026-04-27T05:15:35.936412+00:00 defender sshd[153]: Invalid user admin from 172.30.0.20 port 60616
+2026-04-27T05:15:35.937813+00:00 defender sshd[151]: Invalid user admin from 172.30.0.20 port 60600
+2026-04-27T05:15:35.939146+00:00 defender sshd[153]: pam_unix(sshd:auth): check pass; user unknown
+2026-04-27T05:15:35.939181+00:00 defender sshd[153]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.20 
+2026-04-27T05:15:35.939294+00:00 defender sshd[152]: pam_unix(sshd:auth): check pass; user unknown
+2026-04-27T05:15:35.939300+00:00 defender sshd[152]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.20 
+2026-04-27T05:15:35.939438+00:00 defender sshd[151]: pam_unix(sshd:auth): check pass; user unknown
+2026-04-27T05:15:35.939471+00:00 defender sshd[151]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.20 
+2026-04-27T05:15:35.970143+00:00 defender sshd[150]: Invalid user admin from 172.30.0.20 port 60586
+2026-04-27T05:15:35.971955+00:00 defender sshd[150]: pam_unix(sshd:auth): check pass; user unknown
+2026-04-27T05:15:35.971989+00:00 defender sshd[150]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.20 
+2026-04-27T05:15:38.040698+00:00 defender sshd[151]: Failed password for invalid user admin from 172.30.0.20 port 60600 ssh2
+2026-04-27T05:15:38.040793+00:00 defender sshd[153]: Failed password for invalid user admin from 172.30.0.20 port 60616 ssh2
+2026-04-27T05:15:38.040919+00:00 defender sshd[152]: Failed password for invalid user admin from 172.30.0.20 port 60614 ssh2
+2026-04-27T05:15:38.071940+00:00 defender sshd[150]: Failed password for invalid user admin from 172.30.0.20 port 60586 ssh2
